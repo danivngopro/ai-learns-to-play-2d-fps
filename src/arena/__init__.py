@@ -1,0 +1,1 @@
+"""Core arena simulation."""

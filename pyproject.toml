@@ -1,0 +1,24 @@
+[project]
+name = "ai-learns-2d-shooter"
+version = "0.1.0"
+description = "Top-down 2D multi-agent shooter simulation for reinforcement learning experiments."
+requires-python = ">=3.11"
+dependencies = [
+  "numpy>=1.26",
+  "torch>=2.3",
+  "gymnasium>=1.0",
+  "pettingzoo>=1.24",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0",
+]
+viewer = [
+  "pygame>=2.5",
+]
+rl = []
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
